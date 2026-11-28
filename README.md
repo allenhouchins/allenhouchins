@@ -25,12 +25,12 @@ osquery> SELECT * FROM fleet_live_stats;
 +-----------------------+---------------+---------------------------+
 | fleet_maintained_apps | 1,485         | ▁▁▁▁▂▂▃▃▃▃▃▄▅▃▆█  (16 wk) |
 |   macos / windows     | 969 / 516     |                           |
-| apps_added_last_30d   | +45           |                           |
-| fma_patches_last_7d   | 402           |                           |
-| new_homebrew_casks_7d | 20            | newest: StableBar         |
+| apps_added_last_30d   | +43           |                           |
+| fma_patches_last_7d   | 418           |                           |
+| new_homebrew_casks_7d | 16            | newest: Bloop.email       |
 | latest_fleet_release  | fleet-v4.96.0 |                           |
 +-----------------------+---------------+---------------------------+
-6 rows in set. Last refreshed 2026-11-27 22:17 UTC
+6 rows in set. Last refreshed 2026-11-28 21:16 UTC
 ```
 <!-- LIVE:END -->
 
