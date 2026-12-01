@@ -26,11 +26,11 @@ osquery> SELECT * FROM fleet_live_stats;
 | fleet_maintained_apps | 1,485         | ▁▁▁▁▂▂▃▃▃▃▃▄▄▃▆█  (16 wk) |
 |   macos / windows     | 969 / 516     |                           |
 | apps_added_last_30d   | +42           |                           |
-| fma_patches_last_7d   | 388           |                           |
-| new_homebrew_casks_7d | 17            | newest: T3 Code CLI       |
+| fma_patches_last_7d   | 406           |                           |
+| new_homebrew_casks_7d | 21            | newest: TextureCraft      |
 | latest_fleet_release  | fleet-v4.96.0 |                           |
 +-----------------------+---------------+---------------------------+
-6 rows in set. Last refreshed 2026-11-29 21:26 UTC
+6 rows in set. Last refreshed 2026-12-01 04:10 UTC
 ```
 <!-- LIVE:END -->
 
