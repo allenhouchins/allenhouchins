@@ -20,17 +20,17 @@ osquery> SELECT name, works_at, builds FROM whoami;
 <!-- LIVE:START -->
 ```sql
 osquery> SELECT * FROM fleet_live_stats;
-+-----------------------+---------------+------------------------------+
-| metric                | value         | trend                        |
-+-----------------------+---------------+------------------------------+
-| fleet_maintained_apps | 1,490         | ▁▁▁▂▂▂▃▃▃▂▄▄▃▅▆█  (16 wk)    |
-|   macos / windows     | 969 / 521     |                              |
-| apps_added_last_30d   | +56           |                              |
-| fma_patches_last_7d   | 428           |                              |
-| new_homebrew_casks_7d | 31            | newest: Snowflake ODBC Drive |
-| latest_fleet_release  | fleet-v4.96.0 |                              |
-+-----------------------+---------------+------------------------------+
-6 rows in set. Last refreshed 2026-12-04 21:37 UTC
++-----------------------+---------------+---------------------------+
+| metric                | value         | trend                     |
++-----------------------+---------------+---------------------------+
+| fleet_maintained_apps | 1,492         | ▁▁▁▂▂▂▃▃▃▂▄▄▃▅▆█  (16 wk) |
+|   macos / windows     | 970 / 522     |                           |
+| apps_added_last_30d   | +69           |                           |
+| fma_patches_last_7d   | 453           |                           |
+| new_homebrew_casks_7d | 35            | newest: Winc              |
+| latest_fleet_release  | fleet-v4.96.0 |                           |
++-----------------------+---------------+---------------------------+
+6 rows in set. Last refreshed 2026-12-05 21:27 UTC
 ```
 <!-- LIVE:END -->
 
