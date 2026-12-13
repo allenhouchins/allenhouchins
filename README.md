@@ -26,11 +26,11 @@ osquery> SELECT * FROM fleet_live_stats;
 | fleet_maintained_apps | 1,672        | ▁▁▁▂▂▂▃▂▂▃▄▃▅▆▇█  (16 wk) |
 |   macos / windows     | 971 / 701    |                           |
 | apps_added_last_30d   | +221         |                           |
-| fma_patches_last_7d   | 459          |                           |
-| new_homebrew_casks_7d | 28           | newest: Claude Duet       |
+| fma_patches_last_7d   | 515          |                           |
+| new_homebrew_casks_7d | 28           | newest: Webspace          |
 | latest_fleet_release  | fleet-v5.0.0 |                           |
 +-----------------------+--------------+---------------------------+
-6 rows in set. Last refreshed 2026-12-12 06:43 UTC
+6 rows in set. Last refreshed 2026-12-13 05:21 UTC
 ```
 <!-- LIVE:END -->
 
