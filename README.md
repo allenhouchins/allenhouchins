@@ -26,11 +26,11 @@ osquery> SELECT * FROM fleet_live_stats;
 | fleet_maintained_apps | 1,686        | ▁▁▁▁▁▁▁▁▁▂▁▂▂▃▃█  (16 wk) |
 |   macos / windows     | 977 / 709    |                           |
 | apps_added_last_30d   | +229         |                           |
-| fma_patches_last_7d   | 539          |                           |
-| new_homebrew_casks_7d | 38           | newest: Tavotto           |
+| fma_patches_last_7d   | 574          |                           |
+| new_homebrew_casks_7d | 38           | newest: Editroom          |
 | latest_fleet_release  | fleet-v5.0.0 |                           |
 +-----------------------+--------------+---------------------------+
-6 rows in set. Last refreshed 2026-12-16 06:46 UTC
+6 rows in set. Last refreshed 2026-12-16 21:55 UTC
 ```
 <!-- LIVE:END -->
 
