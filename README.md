@@ -20,17 +20,17 @@ osquery> SELECT name, works_at, builds FROM whoami;
 <!-- LIVE:START -->
 ```sql
 osquery> SELECT * FROM fleet_live_stats;
-+-----------------------+--------------+------------------------------+
-| metric                | value        | trend                        |
-+-----------------------+--------------+------------------------------+
-| fleet_maintained_apps | 1,679        | ▁▁▁▁▁▁▁▁▂▂▂▁▃▃▄█  (16 wk)    |
-|   macos / windows     | 975 / 704    |                              |
-| apps_added_last_30d   | +223         |                              |
-| fma_patches_last_7d   | 441          |                              |
-| new_homebrew_casks_7d | 40           | newest: Meta Quest Virtual D |
-| latest_fleet_release  | fleet-v5.0.0 |                              |
-+-----------------------+--------------+------------------------------+
-6 rows in set. Last refreshed 2026-12-15 10:58 UTC
++-----------------------+--------------+---------------------------+
+| metric                | value        | trend                     |
++-----------------------+--------------+---------------------------+
+| fleet_maintained_apps | 1,686        | ▁▁▁▁▁▁▁▁▁▂▁▂▂▃▃█  (16 wk) |
+|   macos / windows     | 977 / 709    |                           |
+| apps_added_last_30d   | +229         |                           |
+| fma_patches_last_7d   | 539          |                           |
+| new_homebrew_casks_7d | 38           | newest: Tavotto           |
+| latest_fleet_release  | fleet-v5.0.0 |                           |
++-----------------------+--------------+---------------------------+
+6 rows in set. Last refreshed 2026-12-16 06:46 UTC
 ```
 <!-- LIVE:END -->
 
