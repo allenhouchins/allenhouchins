@@ -20,17 +20,17 @@ osquery> SELECT name, works_at, builds FROM whoami;
 <!-- LIVE:START -->
 ```sql
 osquery> SELECT * FROM fleet_live_stats;
-+-----------------------+--------------+------------------------------+
-| metric                | value        | trend                        |
-+-----------------------+--------------+------------------------------+
-| fleet_maintained_apps | 1,687        | ▁▁▁▁▁▁▁▁▁▂▁▂▂▃▃█  (16 wk)    |
-|   macos / windows     | 977 / 710    |                              |
-| apps_added_last_30d   | +228         |                              |
-| fma_patches_last_7d   | 630          |                              |
-| new_homebrew_casks_7d | 41           | newest: Studio Link Standalo |
-| latest_fleet_release  | fleet-v5.0.0 |                              |
-+-----------------------+--------------+------------------------------+
-6 rows in set. Last refreshed 2026-12-18 18:20 UTC
++-----------------------+--------------+---------------------------+
+| metric                | value        | trend                     |
++-----------------------+--------------+---------------------------+
+| fleet_maintained_apps | 1,687        | ▁▁▁▁▁▁▁▁▁▂▁▂▂▃▃█  (16 wk) |
+|   macos / windows     | 977 / 710    |                           |
+| apps_added_last_30d   | +222         |                           |
+| fma_patches_last_7d   | 547          |                           |
+| new_homebrew_casks_7d | 42           | newest: ChatCut           |
+| latest_fleet_release  | fleet-v5.0.1 |                           |
++-----------------------+--------------+---------------------------+
+6 rows in set. Last refreshed 2026-12-19 17:51 UTC
 ```
 <!-- LIVE:END -->
 
