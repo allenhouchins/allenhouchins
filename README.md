@@ -23,14 +23,14 @@ osquery> SELECT * FROM fleet_live_stats;
 +-----------------------+--------------+---------------------------+
 | metric                | value        | trend                     |
 +-----------------------+--------------+---------------------------+
-| fleet_maintained_apps | 1,687        | ▁▁▁▁▁▁▁▁▁▁▁▂▂▃▅█  (16 wk) |
-|   macos / windows     | 977 / 710    |                           |
-| apps_added_last_30d   | +219         |                           |
-| fma_patches_last_7d   | 653          |                           |
-| new_homebrew_casks_7d | 42           | newest: Yab               |
+| fleet_maintained_apps | 1,689        | ▁▁▁▁▁▁▁▁▁▁▁▂▂▂▆█  (16 wk) |
+|   macos / windows     | 978 / 711    |                           |
+| apps_added_last_30d   | +218         |                           |
+| fma_patches_last_7d   | 674          |                           |
+| new_homebrew_casks_7d | 41           | newest: Tern              |
 | latest_fleet_release  | fleet-v5.0.1 |                           |
 +-----------------------+--------------+---------------------------+
-6 rows in set. Last refreshed 2026-12-20 17:54 UTC
+6 rows in set. Last refreshed 2026-12-21 21:49 UTC
 ```
 <!-- LIVE:END -->
 
