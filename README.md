@@ -23,14 +23,14 @@ osquery> SELECT * FROM fleet_live_stats;
 +-----------------------+--------------+---------------------------+
 | metric                | value        | trend                     |
 +-----------------------+--------------+---------------------------+
-| fleet_maintained_apps | 1,691        | ▁▁▁▁▁▁▁▁▁▁▁▂▂▃▆█  (16 wk) |
+| fleet_maintained_apps | 1,691        | ▁▁▁▁▁▁▁▁▁▁▂▂▂▃▇█  (16 wk) |
 |   macos / windows     | 980 / 711    |                           |
-| apps_added_last_30d   | +217         |                           |
-| fma_patches_last_7d   | 660          |                           |
-| new_homebrew_casks_7d | 42           | newest: RemoveMacAI       |
+| apps_added_last_30d   | +209         |                           |
+| fma_patches_last_7d   | 652          |                           |
+| new_homebrew_casks_7d | 41           | newest: LoopCraft         |
 | latest_fleet_release  | fleet-v5.0.1 |                           |
 +-----------------------+--------------+---------------------------+
-6 rows in set. Last refreshed 2026-12-22 20:00 UTC
+6 rows in set. Last refreshed 2026-12-23 19:41 UTC
 ```
 <!-- LIVE:END -->
 
