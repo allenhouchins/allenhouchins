@@ -23,14 +23,14 @@ osquery> SELECT * FROM fleet_live_stats;
 +-----------------------+--------------+---------------------------+
 | metric                | value        | trend                     |
 +-----------------------+--------------+---------------------------+
-| fleet_maintained_apps | 1,691        | ▁▁▁▁▁▁▁▁▁▁▂▂▂▅▇█  (16 wk) |
+| fleet_maintained_apps | 1,691        | ▁▁▁▁▁▁▁▁▁▁▂▂▂▇▇█  (16 wk) |
 |   macos / windows     | 983 / 708    |                           |
 | apps_added_last_30d   | +206         |                           |
-| fma_patches_last_7d   | 297          |                           |
-| new_homebrew_casks_7d | 25           | newest: Longbridge Pro    |
+| fma_patches_last_7d   | 223          |                           |
+| new_homebrew_casks_7d | 26           | newest: Stremio Native    |
 | latest_fleet_release  | fleet-v5.0.1 |                           |
 +-----------------------+--------------+---------------------------+
-6 rows in set. Last refreshed 2026-12-29 20:56 UTC
+6 rows in set. Last refreshed 2026-12-30 20:24 UTC
 ```
 <!-- LIVE:END -->
 
