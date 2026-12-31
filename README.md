@@ -25,12 +25,12 @@ osquery> SELECT * FROM fleet_live_stats;
 +-----------------------+--------------+---------------------------+
 | fleet_maintained_apps | 1,691        | ▁▁▁▁▁▁▁▁▁▁▂▂▂▇▇█  (16 wk) |
 |   macos / windows     | 983 / 708    |                           |
-| apps_added_last_30d   | +206         |                           |
-| fma_patches_last_7d   | 223          |                           |
-| new_homebrew_casks_7d | 26           | newest: Stremio Native    |
+| apps_added_last_30d   | +201         |                           |
+| fma_patches_last_7d   | 236          |                           |
+| new_homebrew_casks_7d | 23           | newest: Gig Performer Pro |
 | latest_fleet_release  | fleet-v5.0.1 |                           |
 +-----------------------+--------------+---------------------------+
-6 rows in set. Last refreshed 2026-12-30 20:24 UTC
+6 rows in set. Last refreshed 2026-12-31 20:40 UTC
 ```
 <!-- LIVE:END -->
 
