@@ -26,11 +26,11 @@ osquery> SELECT * FROM fleet_live_stats;
 | fleet_maintained_apps | 1,692        | ▁▁▁▁▁▁▁▁▁▁▂▂▂▇▇█  (16 wk) |
 |   macos / windows     | 983 / 709    |                           |
 | apps_added_last_30d   | +202         |                           |
-| fma_patches_last_7d   | 197          |                           |
-| new_homebrew_casks_7d | 26           | newest: Tart              |
+| fma_patches_last_7d   | 199          |                           |
+| new_homebrew_casks_7d | 37           | newest: UniFi OS Server   |
 | latest_fleet_release  | fleet-v5.0.1 |                           |
 +-----------------------+--------------+---------------------------+
-6 rows in set. Last refreshed 2027-01-01 20:59 UTC
+6 rows in set. Last refreshed 2027-01-02 19:05 UTC
 ```
 <!-- LIVE:END -->
 
